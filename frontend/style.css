@@ -1,0 +1,199 @@
+
+/* =================================
+   TRANSFORMAI - GLOBAL THEME
+================================= */
+
+.stApp {
+    background: #0b0b10;
+    color: #f5f3fa;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar */
+
+section[data-testid="stSidebar"] {
+    background: #15131d;
+    border-right: 1px solid #30283e;
+}
+
+section[data-testid="stSidebar"] h1 {
+    color: #c9a7ff;
+}
+
+section[data-testid="stSidebar"] p {
+    color: #aaa1b9;
+}
+
+/* Main Header */
+
+.main-header {
+    background: linear-gradient(120deg, #211a30, #171421);
+    border: 1px solid #49345e;
+    border-radius: 18px;
+    padding: 35px;
+    margin-bottom: 30px;
+}
+
+.small-heading {
+    color: #c9a7ff;
+    letter-spacing: 3px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.main-header h1 {
+    color: white;
+    font-size: 38px;
+    font-weight: 700;
+}
+
+.main-header h1 span {
+    color: #c9a7ff;
+}
+
+.subtitle {
+    color: #bcb4c9;
+    font-size: 16px;
+}
+
+/* Section Headings */
+
+h2, h3 {
+    color: #e8dafa !important;
+}
+
+/* Statistics Cards */
+
+.stat-card {
+    background: #191622;
+    border: 1px solid #49345e;
+    border-radius: 15px;
+    padding: 22px;
+    min-height: 140px;
+    margin-bottom: 20px;
+}
+
+.stat-card p {
+    color: #b9a3d5;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.stat-card h2 {
+    color: #d0adff;
+    font-size: 27px;
+    margin: 10px 0;
+}
+
+.stat-card span {
+    color: #a69bad;
+    font-size: 13px;
+}
+
+/* Feature Cards */
+
+.feature-card {
+    background: #191622;
+    border: 1px solid #40304f;
+    border-radius: 15px;
+    padding: 22px;
+    margin-bottom: 18px;
+    min-height: 125px;
+    transition: 0.3s ease;
+}
+
+.feature-card:hover {
+    border-color: #c9a7ff;
+    background: #211a2c;
+    transform: translateY(-3px);
+}
+
+.feature-card h3 {
+    color: #d5b9ff;
+}
+
+.feature-card p {
+    color: #b9b1c4;
+    font-size: 14px;
+}
+
+/* Buttons */
+
+.stButton > button {
+    background: #b990f0;
+    color: #171020;
+    border: none;
+    border-radius: 10px;
+    font-weight: bold;
+    padding: 12px 20px;
+    transition: 0.3s ease;
+}
+
+.stButton > button:hover {
+    background: #d0b4ff;
+    color: #100c17;
+    border: none;
+}
+
+/* File Upload */
+
+[data-testid="stFileUploader"] {
+    background: #191622;
+    border: 1px dashed #9e7bc5;
+    border-radius: 12px;
+    padding: 15px;
+}
+
+/* Select Box */
+
+div[data-baseweb="select"] > div {
+    background: #211b2b;
+    border-color: #59446f;
+    color: white;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+    color: #8f829e;
+    padding: 25px;
+    font-size: 13px;
+    border-top: 1px solid #30283e;
+    margin-top: 40px;
+}
+
+/* =================================
+   QUIZ OPTIONS - VISIBILITY FIX
+================================= */
+
+/* Make all quiz option text clearly visible */
+div[data-testid="stRadio"] label,
+div[data-testid="stRadio"] label p,
+div[data-testid="stRadio"] label span,
+div[data-testid="stRadio"] label div {
+    color: #F5F0FF !important;
+    opacity: 1 !important;
+}
+
+/* Improve radio button visibility */
+div[data-testid="stRadio"] input[type="radio"] {
+    accent-color: #B57BFF !important;
+}
+
+/* Quiz question text */
+div[data-testid="stRadio"] > label {
+    color: #D8BFFF !important;
+    font-weight: 600 !important;
+}
+
+/* Radio option spacing */
+div[data-testid="stRadio"] [role="radiogroup"] {
+    gap: 12px !important;
+}
+
+/* Highlight options when hovering */
+div[data-testid="stRadio"] [role="radiogroup"] label:hover {
+    background-color: rgba(181, 123, 255, 0.12) !important;
+    border-radius: 8px !important;
+}
