@@ -1,4 +1,6 @@
 
+import os
+
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
@@ -10,10 +12,17 @@ app = FastAPI(
     version="1.0.0"
 )
 
-# Allow frontend communication
+# Allow local and deployed frontend communication
+allowed_origins = ["http://localhost:8501"]
+
+frontend_url = os.getenv("FRONTEND_URL", "").strip()
+
+if frontend_url:
+    allowed_origins.append(frontend_url.rstrip("/"))
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:8501"],
+    allow_origins=allowed_origins,
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
